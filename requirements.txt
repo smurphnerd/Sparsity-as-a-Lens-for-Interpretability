@@ -1,0 +1,21 @@
+# Core dependencies
+torch>=1.10.0
+torchvision>=0.11.0
+
+# HuggingFace ecosystem
+transformers>=4.20.0
+datasets>=2.0.0
+huggingface-hub>=0.10.0
+
+# Optimization
+pymoo>=0.6.0
+numpy>=1.21.0
+
+# Utilities
+tqdm>=4.62.0
+
+# Experiment tracking (optional)
+wandb>=0.13.0
+
+# Additional utilities
+pillow>=9.0.0
